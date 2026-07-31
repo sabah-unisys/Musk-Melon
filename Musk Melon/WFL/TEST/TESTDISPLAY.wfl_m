@@ -22,5 +22,7 @@
     END;                                                                          00022000
                                                                                   00023000
   DISPLAY "HELLOJOB: JOB COMPLETED";                                              00024000
+  DISPLAY "HELLOJOB: JOB COMPLETED";                                              00024000
+  DISPLAY "HELLOJOB: JOB COMPLETED";                                              00024000
                                                                                   00025000
 ?END JOB.                                                                         00026000
