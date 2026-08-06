@@ -116,6 +116,13 @@
       <MCPBuildType Condition=" '$(Configuration)' == 'Release' ">Custom</MCPBuildType>
       <MappedHostFileLocation>??TESTVM/DISK/(SABAH)/OBJECT/COBOL/EMPLOYEE/SAMPLE</MappedHostFileLocation>
     </None>
+    <None Include="WFL\TEST\TEST2.wfl_m">
+      <PatchMode>None</PatchMode>
+      <RelativePath>??TESTVM/DISK/(PNISARGA)/TEST2</RelativePath>
+      <SeqDataMarkID>False</SeqDataMarkID>
+      <MCPBuildType Condition=" '$(Configuration)' == 'Debug' ">Custom</MCPBuildType>
+      <MCPBuildType Condition=" '$(Configuration)' == 'Release' ">Custom</MCPBuildType>
+    </None>
   </ItemGroup>
   <PropertyGroup>
     <PreBuildEvent />
