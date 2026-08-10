@@ -12,5 +12,5 @@ DISPLAY "WFL JOB test";                                                         
 %test comment                                                                     00003937
 %sdf                                                                              00003952
 %test comment JUly                                                                00003968
-%comment for branch-ci-cd-test2                                                   00003984
+%another comment for branch-ci-cd-test2                                           00003984
 END JOB;                                                                          00004000
