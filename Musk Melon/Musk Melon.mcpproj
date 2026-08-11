@@ -68,7 +68,7 @@
       <MCPBuildType Condition=" '$(Configuration)' == 'Release' ">Default</MCPBuildType>
       <MCPCompilerOptionCheck Condition=" '$(Configuration)' == 'Release' ">False</MCPCompilerOptionCheck>
       <MCPCompileOptions Condition=" '$(Configuration)' == 'Release' ">00000000</MCPCompileOptions>
-      <MappedHostFileLocation>??TESTVM/DISK/&lt;MYUSERCODE&gt;/COBOL/EMPLOYEE/ADDTWONUM</MappedHostFileLocation>
+      <MappedHostFileLocation>??TESTVM/DISK/(RATNAAMU)/COBOL/EMPLOYEE/ADDTWONUM</MappedHostFileLocation>
     </None>
     <None Include="COBOL\GENERAL\HELLOWORLD.c85_m">
       <PatchMode>None</PatchMode>
