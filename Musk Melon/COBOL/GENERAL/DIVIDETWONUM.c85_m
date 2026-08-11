@@ -1,0 +1,52 @@
+001000 IDENTIFICATION DIVISION.                                                     
+002000 PROGRAM-ID.   CLASS03.                                                       
+003000 AUTHOR.       TEST.                                                          
+004000******************************************************************            
+005000*                                                                *            
+006000* COBOL CLASS - PROGRAM 03                                       *            
+007000*                                                                *            
+008000* 'Modular Arithmetic'                                           *            
+009000*                                                                *            
+010000*  Accept two Integers,                                          *            
+011000*  Divide the first by the second giving a remainder and         *            
+012000*  Display the two results                                       *            
+013000*                                                                *            
+014000******************************************************************            
+015000 ENVIRONMENT DIVISION.                                                        
+016000 DATA DIVISION.                                                               
+017000 WORKING-STORAGE SECTION.                                                     
+018000                                                                              
+019000 01  WS-ACCEPT-1                 PIC 9(06) VALUE ZERO.                        
+020000 01  WS-ACCEPT-2                 PIC 9(06) VALUE ZERO.                        
+021000 01  WS-RESULT                   PIC 9(08) VALUE ZERO.                        
+022000 01  WS-REMAINDER                PIC 9(08) VALUE ZERO.                        
+023000                                                                              
+024000 PROCEDURE DIVISION.                                                          
+025000  S0000-PROGRAM                  SECTION.                                     
+026000   P0000-PROGRAM.                                                             
+027000                                                                              
+028000     DISPLAY "COBOL Class Program 03".                                        
+029000     DISPLAY " ".                                                             
+030000                                                                              
+031000     DISPLAY "Enter an integer between Zero and 999999".                      
+032000     ACCEPT  WS-ACCEPT-1.                                                     
+033000                                                                              
+034000     DISPLAY "Enter another integer between Zero and 999999".                 
+035000     ACCEPT  WS-ACCEPT-2.                                                     
+036000                                                                              
+037000     IF WS-ACCEPT-2 = ZERO                                                    
+038000         DISPLAY "Cannot divide by ZERO!"                                     
+039000         STOP RUN.                                                            
+040000                                                                              
+041000     DIVIDE WS-ACCEPT-1 BY WS-ACCEPT-2                                        
+042000          GIVING    WS-RESULT                                                 
+043000          REMAINDER WS-REMAINDER.                                             
+044000                                                                              
+045000     DISPLAY "Dividing "               WS-ACCEPT-1                            
+046000             " by "                    WS-ACCEPT-2                            
+047000             " gives you a result of " WS-RESULT                              
+048000             " with a remainder of "   WS-REMAINDER.                          
+049000                                                                              
+050000     STOP RUN.                                                                
+051000   P0000-EXIT. EXIT.                                                          
+052000                                                                              
