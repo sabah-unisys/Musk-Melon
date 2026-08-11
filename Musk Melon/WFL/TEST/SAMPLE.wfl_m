@@ -8,8 +8,9 @@ DISPLAY "WFL JOB";                                                              
 DISPLAY "WFL JOB test";                                                           00003645
 %COMMENT 1                                                                        00003666
 %END                                                                              00003750
-DISPLAY "HELLO NEW WORLD";                                                        00003875
+                                                                                  00003875
 %test comment                                                                     00003937
 %sdf                                                                              00003952
 %test comment JUly                                                                00003968
+DISPLAY "HELLO"                                                                   00003984
 END JOB;                                                                          00004000
