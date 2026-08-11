@@ -10,6 +10,8 @@ DISPLAY "WFL JOB test";                                                         
 %END                                                                              00003750
 DISPLAY "HELLO NEW WORLD";                                                        00003875
 %test comment                                                                     00003937
+%sample                                                                           00003942
+                                                                                  00003947
 %sdf                                                                              00003952
 %test comment JUly                                                                00003968
 END JOB;                                                                          00004000
