@@ -9,6 +9,7 @@ DISPLAY "WFL JOB test";                                                         
 %COMMENT 1                                                                        00003666
 %END                                                                              00003750
 DISPLAY "HELLO WORLDddddd";                                                       00003875
+DISPLAY "APRIL 12";                                                               00003906
 %test comment                                                                     00003937
 %sdf                                                                              00003952
 %test comment JUly                                                                00003968
