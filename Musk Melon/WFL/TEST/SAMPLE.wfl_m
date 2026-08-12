@@ -7,6 +7,7 @@ DISPLAY "HELLO WORLD 2";                                                        
 DISPLAY "WFL JOB";                                                                00003624
 DISPLAY "WFL JOB test";                                                           00003645
 %COMMENT 1                                                                        00003666
+%change 1                                                                         00003708
 %END                                                                              00003750
 DISPLAY "HELLO NEW WORLD";                                                        00003875
 %test comment                                                                     00003937
